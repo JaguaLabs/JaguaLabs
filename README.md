@@ -1,6 +1,5 @@
 <div align="center">
-  <img src="./1798561567285.png.
-" alt="Jagua Labs Studio — Design, code, build." width="100%" />
+  <img src="./1798561567285.png" alt="Jagua Labs Studio" width="100%" />
 
   <br />
 
